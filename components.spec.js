@@ -1,0 +1,51 @@
+// Component Specifications - Auto-generated
+export const componentSpecs = {
+  company: {
+    name: 'Company',
+    variants: [
+      { name: 'Amazon', fullName: 'Company=Amazon' },
+      { name: 'Dribbble', fullName: 'Company=Dribbble' },
+      { name: 'Hubspot', fullName: 'Company=Hubspot' },
+      { name: 'Notion', fullName: 'Company=Notion' },
+      { name: 'Netflix', fullName: 'Company=Netflix' },
+      { name: 'Zoom', fullName: 'Company=Zoom' },
+    ]
+  },
+  property1: {
+    name: 'Property 1',
+    variants: [
+      { name: 'Green', fullName: 'Property 1=Green' },
+      { name: 'Default', fullName: 'Property 1=Default' },
+      { name: 'Buttonsecondary', fullName: 'Property 1=Button secondary' },
+      { name: 'Buttonprimary', fullName: 'Property 1=Button primary' },
+      { name: 'Black', fullName: 'Property 1=Black' },
+      { name: 'White', fullName: 'Property 1=White' },
+      { name: 'White2', fullName: 'Property 1=White 2' },
+      { name: 'Simplegreen', fullName: 'Property 1=Simple green' },
+      { name: 'Minus', fullName: 'Property 1=Minus' },
+      { name: 'Plus', fullName: 'Property 1=Plus' },
+      { name: 'Variant2', fullName: 'Property 1=Variant2' },
+      { name: 'Buttontertiary', fullName: 'Property 1=Button tertiary' },
+      { name: 'Green', fullName: 'Property 1=Green' },
+      { name: 'Buttonprimary', fullName: 'Property 1=Button primary' },
+      { name: 'Buttontertiary', fullName: 'Property 1=Button tertiary' },
+      { name: 'Black', fullName: 'Property 1=Black' },
+      { name: 'Buttontertiary', fullName: 'Property 1=Button tertiary' },
+      { name: 'Buttonsecondary', fullName: 'Property 1=Button secondary' },
+      { name: 'Default', fullName: 'Property 1=Default' },
+      { name: 'Variant2', fullName: 'Property 1=Variant2' },
+      { name: 'White', fullName: 'Property 1=White' },
+      { name: 'White', fullName: 'Property 1=White' },
+      { name: 'White2', fullName: 'Property 1=White 2' },
+      { name: 'Black', fullName: 'Property 1=Black' },
+      { name: 'Black2', fullName: 'Property 1=Black 2' },
+      { name: 'Green', fullName: 'Property 1=Green' },
+      { name: 'Green2', fullName: 'Property 1=Green 2' },
+      { name: 'Simplegreen', fullName: 'Property 1=Simple green' },
+      { name: 'Simplewhite', fullName: 'Property 1=Simple white' },
+      { name: 'Simpleblack', fullName: 'Property 1=Simple black' },
+      { name: 'Plus', fullName: 'Property 1=Plus' },
+      { name: 'Minus', fullName: 'Property 1=Minus' },
+    ]
+  },
+};
